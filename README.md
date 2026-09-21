@@ -2,7 +2,7 @@
 
 Status: Active portfolio archive
 
-wchowellarchive is my engineering portfolio and project archive. I use it to collect hardware, embedded systems, PCB, robotics, software-support, and older archive projects in one place so each project can be understood beyond a short resume bullet.
+wchowellarchive is the site where I keep photos, notes, and links for projects I have built over the years. It includes my current electronics and robotics work along with older software and game projects.
 
 ![Portfolio homepage preview](media/portfolio-homepage.png)
 
@@ -10,31 +10,17 @@ wchowellarchive is my engineering portfolio and project archive. I use it to col
 
 [wchowellarchive.web.app](https://wchowellarchive.web.app)
 
-## Purpose
-
-The portfolio acts as a public index of my engineering work. It gives project context, photos, documentation links, and repository links for work that is useful to show publicly.
-
-The strongest role of the site is to support the larger professional narrative:
-
-> Electrical engineering student building toward embedded systems, PCB design, robotics, product development, power electronics, and engineering automation.
-
 ## Project Focus
 
-I organize the archive to keep electrical and product-oriented work visible first while still preserving older software and learning projects.
+I keep the electronics and robotics projects near the top and preserve the older projects as a record of what I worked on before studying electrical engineering.
 
 Current emphasis:
 
 - ESP32-based robotics and embedded control
 - PCB design, battery protection, and power distribution
-- Hardware/software/mechanical integration
-- Engineering automation and AI-assisted EDA workflows
-- Supporting software tools and cloud-connected project infrastructure
-
-## Repository Scope
-
-I keep this repository as a project exhibit, not the deployment source for the live website.
-
-I keep it lightweight so visitors can understand what the portfolio is, why it exists, and where to view it without browsing through static site implementation files or deployment configuration.
+- Projects that combine firmware, electronics, and 3D-printed parts
+- EasyEDA automation and open-source contributions
+- Desktop utilities and web applications
 
 ## Featured Work
 
@@ -44,11 +30,12 @@ My portfolio currently highlights projects such as:
 - Low-Voltage Cutoff PCB
 - Dual Robotic Arms
 - Web-Controlled RC Car
-- AI-assisted PCB design and EDA automation work
-- Supporting software and older archive projects
+- EasyEDA Copilot contributions
+- Word-Math, Macro, and older software projects
 
-## Maintenance Notes
+## Planned Updates
 
-I want the live portfolio to keep evolving as stronger engineering work is completed. Future updates should prioritize measured results, cleaner project photos, schematics, PCB renders, firmware architecture, and revision history for hardware projects.
-
-Software projects can remain visible, but I want them to support the electrical-engineering and product-development story rather than dominate the portfolio.
+- Add measured test results to hardware pages.
+- Replace older project photos where clearer ones are available.
+- Add more schematics, PCB renders, pin maps, and firmware notes.
+- Record hardware revisions as projects change.
