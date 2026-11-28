@@ -1,5 +1,7 @@
 # wchowellarchive
 
+Status: Working
+
 wchowellarchive is the site where I keep photos, notes, and links for projects I have built over the years. It includes my current electronics and robotics work along with older software and game projects.
 
 ![Portfolio homepage preview](media/portfolio-homepage.png)
